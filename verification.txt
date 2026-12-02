@@ -1,0 +1,19 @@
+Wang binary-word inequality, k = n - 8
+2026-12-03T01:19:36+05:30
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474
+Both complete counting definitions match ffb72abdd731d6916cafe00b496f141cddb50081:statements/mo-491521.lean.
+254 local Lean source modules in the theorem import closure.
+SHA-256 of module names and source bytes in dependency order: 8d3253f165ced8a2bfca1a610e2ce25fe031ddc7d6df632dc7c2ed8198292f0a
+Scanned the local import closure for sorry, admit, native_decide, axiom, unsafe, extern. No matches in noncomment source.
+A fresh Lean process imported the theorem and typechecked an adapter in the upstream namespace against the two definitions extracted from the pinned source. The upstream conjecture was not imported.
+
+WangEight.wang_n_minus_eight {n d : ℕ} (hn : 8 ≤ n) (hd : 2 * d < n) (y : Fin n → Fin 2) :
+  WangEight.Original.volume n (n - 8) d y ≤ WangEight.Original.volume n (n - 8) d fun x => 1
+'WangEight.wang_n_minus_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+WangEight.wang_nat_sub_eight {n d : ℕ} (hd : 2 * d < n) (y : Fin n → Fin 2) :
+  WangEight.Original.volume n (n - 8) d y ≤ WangEight.Original.volume n (n - 8) d fun x => 1
+'WangEight.wang_nat_sub_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+OMA.S_mo_491521.cutoff_eight (n k d : ℕ) (y : Fin n → Fin 2) (hk : k = n - 8) (hd : 2 * d < n) :
+  OMA.S_mo_491521.volume n k d y ≤ OMA.S_mo_491521.volume n k d fun x => 1
+'OMA.S_mo_491521.cutoff_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
